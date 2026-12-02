@@ -1,16 +1,13 @@
-## Hi there 👋
+# 안녕하세요, 황지민입니다 👋
 
-<!--
-**ilegood/ilegood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 소개
+- 🌱 요즘 React와 TypeScript를 공부하고 있어요
+- 💬 질문 환영합니다!
+- 📫 연락처: example@email.com
 
-Here are some ideas to get you started:
+## 사용 기술
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## GitHub 통계
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=hong123&show_icons=true)
